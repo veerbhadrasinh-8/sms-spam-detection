@@ -1,6 +1,6 @@
 # FastAPI review: a two-minute walkthrough
 
-The API runs locally. A hosted deployment, API key, or retraining is not needed to demonstrate the supplied model.
+Python 3.11 or later is required. The API runs locally. A hosted deployment, API key, or retraining is not needed to demonstrate the supplied model.
 
 ## 1. Install and start
 

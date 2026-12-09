@@ -1,6 +1,6 @@
 # SMS Spam Detection — Set D
 
-Reproducible, CPU-only SMS spam classifier. Python 3.10+.
+Reproducible, CPU-only SMS spam classifier. Python 3.11+.
 
 ## Reviewer overview
 
@@ -19,7 +19,7 @@ python predict.py "Congratulations, claim your free prize now"
 uvicorn api:app --host 127.0.0.1 --port 8000
 ```
 
-macOS/Linux commands are shown above. On Windows, activate with `.venv\Scripts\activate` after creating the environment with `py -m venv .venv`. A CPU is sufficient; no GPU or external API key is needed. Training and prediction work offline once dependencies are installed because the source dataset and model are included. Use the recorded versions in `environment.json` when reproducing the supplied serialized model; broad version ranges in `requirements.txt` do not guarantee binary compatibility across scikit-learn releases.
+macOS/Linux commands are shown above. On Windows, activate with `.venv\Scripts\activate` after creating the environment with `py -m venv .venv`. A CPU is sufficient; no GPU or external API key is needed. Training and prediction work offline once dependencies are installed because the source dataset and model are included. Use the recorded versions in `environment.json` when reproducing the supplied serialized model; `requirements.txt` pins scikit-learn to the saved model's version (1.8.0); other library versions are recorded for reference.
 
 Training regenerates the model, metrics, error samples, and figures in this folder. Prediction uses the existing model without retraining. `examples.json` contains synthetic input records for demonstration; these are not additional evaluation data. Open `http://127.0.0.1:8000/docs` while the server is running to try the endpoint, and press Ctrl+C in its terminal to stop it.
 

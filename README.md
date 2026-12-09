@@ -94,7 +94,7 @@ python verify.py
 
 Training regenerates the model, figures, statistics, CV results and error examples. Eight verification checks cover split integrity, training-only vocabulary/IDF, saved-model metrics, inference, input validation, CLI behavior, masking and API validation. The HTTP check is skipped if its optional dependency is missing.
 
-Python 3.10+ and a CPU are sufficient. Dependencies require installation access; the bundled model and dataset permit offline prediction/training afterward. [environment.json](environment.json) records the versions used. Serialized scikit-learn artifacts may be incompatible with other releases; use matching versions or retrain. Load joblib artifacts only from trusted sources.
+Python 3.11+ and a CPU are sufficient. Dependencies require installation access; the bundled model and dataset permit offline prediction/training afterward. [environment.json](environment.json) records the versions used. Serialized scikit-learn artifacts may be incompatible with other releases; use matching versions or retrain. Load joblib artifacts only from trusted sources.
 
 ## Evaluation at a glance
 
