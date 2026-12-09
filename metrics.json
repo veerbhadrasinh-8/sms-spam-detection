@@ -1,0 +1,55 @@
+{
+  "raw_rows": 5572,
+  "empty_messages": 0,
+  "duplicate_text_rows": 403,
+  "conflicting_duplicate_texts": 0,
+  "clean_rows": 5169,
+  "class_counts": {
+    "ham": 4516,
+    "spam": 653
+  },
+  "length_by_class": {
+    "ham": {
+      "mean": 70.91,
+      "median": 53.0
+    },
+    "spam": {
+      "mean": 137.7,
+      "median": 148.0
+    }
+  },
+  "train_rows": 4135,
+  "test_rows": 1034,
+  "selected_model": "naive_bayes",
+  "selection_rule": "highest mean training-CV spam F1; no test-set selection",
+  "test": {
+    "accuracy": 0.9825918762088974,
+    "spam_precision": 0.9669421487603306,
+    "spam_recall": 0.8931297709923665,
+    "spam_f1": 0.9285714285714286,
+    "confusion_matrix_labels": [
+      "ham",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        899,
+        4
+      ],
+      [
+        14,
+        117
+      ]
+    ],
+    "ham_blocked": 4,
+    "spam_allowed": 14,
+    "precision_95pct_wilson": [
+      0.9180772072778853,
+      0.9870708186058748
+    ],
+    "recall_95pct_wilson": [
+      0.8285947262262152,
+      0.9352652979890717
+    ]
+  }
+}

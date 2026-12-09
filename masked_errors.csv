@@ -1,0 +1,11 @@
+actual,predicted,message,predicted_spam_probability,length
+spam,ham,Hi if ur lookin 4 saucy daytime fun wiv busty married woman Am free all next week Chat now 2 sort time [NUMBER] [NAME] Calls£1/[ADDRESS],0.041189847188007576,159
+ham,spam,I'm [NAME]:)i got call from your number.,0.6408976769740943,39
+spam,ham,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,0.29287284913266926,158
+spam,ham,Hi its [NAME] Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day [NUMBER] [NAME] x Calls£1/[ADDRESS],0.006824079635872629,160
+spam,ham,Missed call alert. These numbers called but left no message. [NUMBER],0.07022720293191838,72
+spam,ham,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.002272667137319141,152
+spam,ham,Check Out Choose Your Babe Videos @ [URL] fgkslpoPW fgkslpo,0.22260529990068623,69
+spam,ham,[NUMBER] FROM [NUMBER] LOST 3POUND HELP,0.17142877584136237,33
+ham,spam,K:)eng rocking in ashes:),0.5484157176148858,25
+spam,ham,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",0.0031940729087091935,146
