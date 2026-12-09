@@ -100,7 +100,7 @@ python -m pip install -r requirements-test.txt
 python verify.py
 ```
 
-Its API check uses FastAPI's in-process test client; it does not require a running server or an available network port.
+Its API check uses HTTPX's ASGI transport to exercise the application in process; it does not require a running server or an available network port.
 
 ## Stop or troubleshoot
 

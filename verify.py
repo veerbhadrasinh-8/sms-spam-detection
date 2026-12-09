@@ -1,4 +1,5 @@
 """Check packaged data, pipeline, CLI, and optional API: python verify.py."""
+import asyncio
 import json
 from pathlib import Path
 import subprocess
@@ -72,15 +73,26 @@ class SubmissionChecks(unittest.TestCase):
 
     def test_api(self):
         try:
-            from fastapi.testclient import TestClient
+            import httpx
         except ImportError:
             self.skipTest("Install requirements-test.txt to verify HTTP API")
         from api import app
-        client = TestClient(app)
-        for body, status in [({"message": "Are we meeting at 6?"}, 200),
-                             ({"message": " "}, 422), ({"message": 42}, 422),
-                             ({"message": None}, 422), ({}, 422)]:
-            self.assertEqual(client.post("/predict", json=body).status_code, status)
+
+        async def check_requests():
+            transport = httpx.ASGITransport(app=app)
+            async with httpx.AsyncClient(
+                transport=transport, base_url="http://testserver"
+            ) as client:
+                for body, status in [({"message": "Are we meeting at 6?"}, 200),
+                                     ({"message": " "}, 422), ({"message": 42}, 422),
+                                     ({"message": None}, 422), ({}, 422)]:
+                    with self.subTest(body=body):
+                        response = await client.post("/predict", json=body)
+                        self.assertEqual(response.status_code, status)
+                        if status == 200:
+                            self.assertEqual(response.json(), predict_message(body["message"]))
+
+        asyncio.run(check_requests())
 
 
 if __name__ == "__main__":
